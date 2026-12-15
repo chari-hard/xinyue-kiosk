@@ -13,7 +13,8 @@ header {
     background-color: #00000067;
     padding: 20px 20px 10px;
     width: 100%;
-    position: absolute;
+    position: fixed;
+    z-index: 99;
     top: 0;
     box-shadow: 0 0 20px 20px #00000067;
 }
@@ -151,17 +152,18 @@ main > div > img {
 
 
 
-.featured-dishes {
+.section-featured-dishes {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
     min-height: 100vh;
     background-color: var(--dark-secondary-color);
-    padding: 80px 0;
+    box-shadow: inset 0px 0px 80px #000000;
+    padding: 90px 0;
 }
 
-.featured-dishes > div {
+.section-featured-dishes > div {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -169,17 +171,18 @@ main > div > img {
     width: 100%;
     max-width: 1500px;
     padding: 0 20px;
-    gap: 30px;
+    gap: 50px;
 }
 
-.featured-dishes h2 {
+.section-featured-dishes h2 {
     font-family: var(--section-title-font);
+    font-size: var(--section-title-font-size);
     color: var(--light-text-color);
     font-weight: var(--weight-regular);
     text-align: center;
 }
 
-.featured-dishes h2 > span {
+.section-featured-dishes h2 > span {
     color: var(--primary-text-color);
 }
 
@@ -318,3 +321,53 @@ main > div > img {
         #right-bottom {
             transform: rotate(180deg);
         }
+
+        
+/* -------------------------------------------- about us section -------------------------------------------- */
+
+.section-about-us {
+    width: 100%;
+    background-image: url(../assets/images/backgrounds/about-us.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    color: var(--primary-text-color);
+}
+
+.section-about-us > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+    background-color: #350000b7;
+    backdrop-filter: blur(5px);
+}  
+
+.section-about-us > div > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 600px;
+    text-align: justify;
+}
+
+.section-about-us h2 {
+    font-family: var(--section-title-font);
+    font-size: var(--section-title-font-size);
+    font-weight: var(--weight-regular);
+}
+
+.section-about-us p {
+    font-family: var(--body-font);
+}
+
+.about-us-description {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: var(--body-font);
+}
