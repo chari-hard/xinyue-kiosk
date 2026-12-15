@@ -1,2 +1,52 @@
 @import url(./global.css);
 
+
+/* ----- header ------ */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #00000067;
+    padding: 20px 20px 10px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    box-shadow: 0 0 20px 20px #00000067;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1300px;
+}
+
+header div {
+    display: flex;
+    justify-content: flex-end;
+    width: 62px;
+    cursor: pointer;
+}
+
+header img {
+    width: 40px;
+}
+
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+header li a {
+    color: var(--light-text-color);
+    font-family: var(--body-font);
+}
+
+header nav span {
+    color: var(--primary-text-color);
+    font-family: var(--brand-font);
+    cursor: pointer;
+}
