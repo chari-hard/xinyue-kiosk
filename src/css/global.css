@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+:root {
+    --primary-color: #C89D54;
+    --secondary-color: #A62C2B;
+    --dark-primary-color: #6E4500;
+    --dark-secondary-color: #350000;
+
+    --light-text-color: #ffffff;
+    --primary-text-color: #C89D54;
+    --dark-primary-text-color: #6E4500;
+
+    --highlight-color: #C89D54;
+
+    /* ------------ */
+
+    --h1-font-size: 64px;
+    --subtitle-font-size: 32px;
+    --section-title-font-size: 32px;
+    --card-title-font-size: 32px;
+    --description-font-size: 20px;
+    --body-font-size: 16px;
+    --subtext-font-size: 13px;
+
+    --brand-font: "Cinzel Decorative", serif;
+    --section-title-font: "Diplomata SC", serif;
+    --subtitle-font: "Kaushan Script", cursive;
+    --card-title-font: "Allura", cursive;
+    --body-font: "Alyamama", serif;
+
+    --weight-light: 300;
+    --weight-regular: 400;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+}
