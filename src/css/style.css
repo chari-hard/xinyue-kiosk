@@ -1,5 +1,8 @@
 @import url(./global.css);
 
+body {
+    background-color: #000000;
+}
 
 /* ----- header ------ */
 
@@ -48,5 +51,67 @@ header li a {
 header nav span {
     color: var(--primary-text-color);
     font-family: var(--brand-font);
+    cursor: pointer;
+}
+
+/* ----- main ----- */
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 95vh;
+    background-image: url(../assets/images/backgrounds/elhero.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+main > div {
+    display: flex;
+    gap: 20px;
+}
+
+main > div > img {
+    height: 275px;
+}
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: fit-content;
+    width: 350px;
+    gap: 20px;
+}
+
+.main-content h1 {
+    font-family: var(--brand-font);
+    font-size: var(--h1-font-size);
+    color: var(--primary-text-color);
+}
+
+.main-content h2 {
+    font-family: var(--subtitle-font);
+    font-size: var(--subtitle-font-size);
+    color: var(--light-text-color);
+}
+
+.main-content h2 span {
+    color: var(--primary-text-color);
+}
+
+.main-content p {
+    font-family: var(--body-font);
+    color: var(--light-text-color);
+    width: 90%;
+}
+
+.main-content button {
+    color: var(--primary-color);
+    border: 1.5px solid var(--primary-color);
+    background-color: transparent;
+    padding: 10px 30px;
+    width: fit-content;
     cursor: pointer;
 }
