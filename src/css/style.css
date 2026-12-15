@@ -37,7 +37,6 @@ header img {
     width: 40px;
 }
 
-
 header nav ul {
     display: flex;
     gap: 20px;
@@ -52,6 +51,21 @@ header nav span {
     color: var(--primary-text-color);
     font-family: var(--brand-font);
     cursor: pointer;
+}
+
+@media (max-width: 530px) {
+
+    header nav {
+        justify-content: center;
+    }
+
+    header div {
+        display: none;
+    }
+
+    header span {
+        display: none;
+    }
 }
 
 /* ----- main ----- */
