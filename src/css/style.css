@@ -392,3 +392,72 @@ main > div > img {
         text-align: center;
     }
 }
+
+
+/* -------------------------------------------- about us section -------------------------------------------- */
+
+.section-our-space {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vw);
+    background-image: url(../assets/images/backgrounds/ourspace.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 90px 20px;
+}
+
+.section-our-space h2 {
+    font-family: var(--section-title-font);
+    font-size: var(--section-title-font-size);
+    color: var(--secondary-color);
+}
+
+.section-our-space h2.subtitle {
+    display: none;
+}
+
+.section-our-space div {
+    display: flex;
+    gap: 10px;
+}
+
+.left-container-ourspace {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.left-container-ourspace h2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-container-ourspace div {
+    display: flex;
+    gap: 10px;
+}
+
+.section-our-space img {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 2 / 1;
+    
+    object-fit: cover
+}
+
+.section-our-space > div > h2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--primary-text-color);
+    background-color: var(--secondary-color);
+    padding: 0 5px;
+}
+
+img.mini-picture {
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+}
+
